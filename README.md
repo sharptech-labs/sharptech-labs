@@ -42,5 +42,4 @@ My goal is to grow into a professional IT role where I can apply my skills, keep
 ---
 
 ## 📫 Connect with Me
-- **LinkedIn:** www.linkedin.com/in/henry-meiners-614a03383  
-- **GitHub:** github.com/sharptech-labs
+- **LinkedIn:** www.linkedin.com/in/henry-meiners-614a03383
