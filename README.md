@@ -24,7 +24,11 @@ Active Directory, Windows Server, identity, permissions, and Group Policy exerci
 ➡️ *More modules coming soon.*
 
 ### **Linux Lab**
-Common features and commands in Linux, specifically made for the CompTIA A+ 1202 exam.
+➡️Common features and commands in Linux, specifically made for the CompTIA A+ 1202 exam.
+
+### **Microsoft 365 Admin Lab**
+Practicing real‑world identity management, licensing, mailbox administration, Teams setup, and security fundamentals.  
+➡️ *More modules coming soon.*
 
 ---
 
